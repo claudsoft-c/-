@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>store | product</title>
+    <link rel="icon" href="images/icon.webp">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header>
+        <div class="top-header d-flex align-items-center py-2 ">
+            <div class="container">
+                <div class="row">
+
+                    <div class=" col-6 col-md-2 mt-2 col-md-4">
+                        <a href="">
+                            <img width="50px" src="images/logo.webp" alt="">
+                        </a>
+                    </div>
+
+
+                    <div class=" col-6 col-md-2 mt-2 col-md-4">
+                        <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه">
+                    </div>
+
+
+
+                    <div class="col-md-4 left-header d-flex align-items-center d-none d-lg-flex justify-content-end">
+                        <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+                            <span>
+                                السلة
+                            </span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+                        <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+                            <span>
+                                الدخول
+                            </span>
+                            <i class="fa-solid fa-user"></i>
+                        </a>
+                        <a href="">
+                            <span>
+                                المفضلة </span>
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="buttom-header">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container">
+                    <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                    <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div>
+
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#login">
+                            <i class="fa-solid fa-user"></i>
+                        </button>
+                    </div>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الجينزات الرجالي</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الاحذية</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الكنزات الرجالي</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الجواكيت الر جالي</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">المدارسي</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">قسم النسائي</a>
+                            </li>
+
+
+                        </ul>
+
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+    <div class="container mt-5">
+
+        <nav style="--bs-breadcrumb-divider: url(&#34;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M2.5 0L1 1.5 3.5 4 1 6.5 2.5 8l4-4-4-4z' fill='%236c757d'/%3E%3C/svg%3E&#34;);"
+            aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">الرئيسية</a></li>
+                <li class="breadcrumb-item " aria-current="page">طقم رسمي</li>
+                <li class="breadcrumb-item active" aria-current="page">جينز </li>
+            </ol>
+        </nav>
+
+
+        <div class="row justify-content-end ">
+            <div class="col-md-4">
+
+
+
+                <div id="carouselExampleIndicators" class="carousel slide">
+                    <div class="carousel-indicators carousel-images">
+                        <img data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active img-slider"
+                            src="images/bs1.jpeg" alt="">
+                        <img data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" class=" img-slider"
+                            aria-label="Slide 2" src="images/bs2.jpg" alt="">
+                        <img data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" class=" img-slider"
+                            aria-label="Slide 3" src="images/bs3.jpg" alt="">
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/bs1.jpeg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/bs2.jpg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/bs3.jpg" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="col-md-7">
+
+                <img width="40%" class="mt-3 " src="images/fo2.jpg" alt="">
+                <h1 class="modal-title fs-5 my-3">
+                    طقم رسمي لون اسود
+                </h1>
+                <p class="product-description">
+                    طقم رسمي رجالي فخم قماش مستورد مقاسات كبيرة ومريحة وبسعر ولا اروع
+                </p>
+                <div class="quick-reviews mt-3">
+                    <span>تقييمات المستخدمين:</span>
+                    <div class="stars mb-2 d-inline-flex">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+                <div class="price mb-3">
+                    <span> السعر 300$  </span>
+                    <span>400$</span>
+                </div>
+                <div class="btns d-flex gap-3">
+                    <div class="btn-group btns-quantity ">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+                    <div class="d-flex gap-1 add-btn">
+                        <button class="btn btn-danger">اضافة الى السلة</button>
+                        <button class="btn btn-success">شراء الان</button>
+                    </div>
+
+                </div>
+                <hr>
+                <div class="gategory mb-3">
+                    <span>التصنيفات:</span>
+                    <a href="">البسة حلب</a>
+
+                </div>
+
+                <div class="share">
+                    <span>المشاركة</span>
+                    <div class="share-icons d-inline-flex gap-2">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+     <!-- منتجات خاصة -->
+  <div class="container pt-5">
+    <ul class="nav nav-tabs ">
+      <li class="nav-item">
+        <a class="nav-link active" aria-current="page" data-bs-toggle="tab" href="#description">تفاصيل المنتج </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="tab" href="#reviews">المراجعات</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="tab" href="#jens">بيانات الشحن</a>
+      </li>
+
+    </ul>
+
+
+    <div class="tab-content">
+      <div class="tab-pane fade mt-5 show active " id="description">
+
+      <div class="row row-cols-md-2 flex-column-reverse flex-md-row">
+        <div class="col">
+            <p>طقم رسمي رجالي انيق قماش تركي وصناعة تركية حديثة ذو دقة عالية ومصنوع ب احترافية</p>
+            <p>طقم رسمي رجالي انيق قماش تركي وصناعة تركية حديثة ذو دقة عالية ومصنوع ب احترافية</p>
+            <p>طقم رسمي رجالي انيق قماش تركي وصناعة تركية حديثة ذو دقة عالية ومصنوع ب احترافية</p>
+           
+
+        </div>
+        <div class="col">
+            <img class="img-fluid w-70" src="images/bs2.jpg" alt="">
+        </div>
+      </div>
+
+
+      </div>
+      <div class="tab-pane fade mt-5 " id="reviews">
+      <div class="row justify-content-start gap-5 flex-column-reverse flex-md-row m-2">
+<div class="col col-md-5 review-section">
+    <h3 class="review-title">يسعدنا ابداء رأيكم بالمنتج</h3>
+    <form action="">
+        <div class="mb-3">
+            <label for="" class="form-label"></label>
+            <input type="text" class="form-control" placeholder="اللرجاء ادخال الاسم">
+        </div>
+        <div class="mb-3">
+            <label for="" class="form-label"></label>
+            <input type="email" class="form-control" placeholder="اللرجاء ادخال البريد">
+        </div>
+        <div class="mb-3">
+            <label for="" class="form-label"></label>
+<textarea name="" id="" class="form-control" rows="5"></textarea>
+        </div>
+        <button class="btn btn-danger">ارسال البيانات</button>
+    </form>
+</div>
+<div class="col col-md-5 review-section">
+    <h3 class="review-title">تقييمات العملاء الاكارم</h3>
+    <h3>4.8</h3>
+      <div class="stars mb-2 d-inline-flex">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-title">4500 عميل ابدى رأيه بالمنتج</p>
+                    <div class="d-flex flex-column gap-4">
+          <div class="d-flex align-items-center gap-3">
+            <span>5                         <i class="fa-solid fa-star"></i>
+</span>
+                          <div class="progress flex-grow-1" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" style="width: 90%"></div>
+</div>
+          </div>
+          <div class="d-flex align-items-center gap-3">
+            <span>4                        <i class="fa-solid fa-star"></i>
+</span>
+                          <div class="progress flex-grow-1" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 70%"></div>
+</div>
+          </div>
+          <div class="d-flex align-items-center gap-3">
+            <span>3                        <i class="fa-solid fa-star"></i>
+</span>
+                          <div class="progress flex-grow-1" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 50%"></div>
+</div>
+          </div>
+          <div class="d-flex align-items-center gap-3">
+            <span>2                         <i class="fa-solid fa-star"></i>
+</span>
+                          <div class="progress flex-grow-1" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 30%"></div>
+</div>
+          </div>
+          <div class="d-flex align-items-center gap-3">
+            <span>1                        <i class="fa-solid fa-star"></i>
+</span>
+                          <div class="progress flex-grow-1" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 10%"></div>
+</div>
+          </div>
+
+
+
+
+                    </div>
+</div>
+            
+        </div>
+      </div>
+      <div class="tab-pane fade mt-5" id="jens">
+ <div class="row row-cols-md-2 flex-column-reverse flex-md-row">
+        <div class="col">
+            <h2 class="review-title text-danger">تعليمات الشحن للاجهزة الالكترونية</h2>
+            <h3 class="review-title">التغليف الامن</h3>
+            <p>طقم رسمي رجالي انيق قماش تركي وصناعة تركية حديثة ذو دقة عالية ومصنوع ب احترافية</p>
+            <p>طقم رسمي رجالي انيق قماش تركي وصناعة تركية حديثة ذو دقة عالية ومصنوع ب احترافية</p>
+            <p>طقم رسمي رجالي انيق قماش تركي وصناعة تركية حديثة ذو دقة عالية ومصنوع ب احترافية</p>
+                       <h3 class="review-title">التعامل مع الشركات العالمية </h3>
+            <p>طقم رسمي رجالي انيق قماش تركي وصناعة تركية حديثة ذو دقة عالية ومصنوع ب احترافية</p>
+            <p>طقم رسمي رجالي انيق قماش تركي وصناعة تركية حديثة ذو دقة عالية ومصنوع ب احترافية</p>
+
+                       <h3 class="review-title">تفاصيل الشحن    </h3>
+            <p>طقم رسمي رجالي انيق قماش تركي وصناعة تركية حديثة ذو دقة عالية ومصنوع ب احترافية</p>
+
+        </div>
+        <div class="col d-flex">
+            <img class="img-fluid w-70" src="images/bs8.jpg" alt="">
+        </div>
+      </div>
+       
+      </div>
+
+
+
+    </div>
+  </div>
+
+
+  <!-- يداية سلايدر -->  
+     <!-- متعلق -->
+  <section class=" mt-5">
+    <div class="container">
+      <h2 class=" section-title"> المنتجات  المشابهة</h2>
+
+      <!-- Slider main container -->
+      <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+          <!-- Slides -->
+
+
+          <div class="col product mb-3 boy swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="guick-icons">
+                <a href="#guick-product" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href=""> <i class="fa-regular fa-heart"></i>
+                </a>
+
+
+                <a href=""> <i class="fa-solid fa-code-compare"></i>
+                </a>
+
+              </div>
+              <img src="images/bs1.jpeg" alt="">
+              <div class="product-info">
+                <h3>طقم رسمي </h3>
+                طقم رسمي انيق مناسب للحفلات الرسمية
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span> السعر300$ </span>
+                  <span>400$</span>
+                </div>
+                <button class="btn btn-danger w-100">اضافة الى السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 boy swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="guick-icons">
+                <a href="#guick-product" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href=""> <i class="fa-regular fa-heart"></i>
+                </a>
+
+
+                <a href=""> <i class="fa-solid fa-code-compare"></i>
+                </a>
+
+              </div>
+              <img src="images/bs1.jpeg" alt="">
+              <div class="product-info">
+                <h3>طقم رسمي</h3>
+                طقم رسمي انيق مناسب للحفلات الرسمية
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span> السعر300$ </span>
+                  <span>400$</span>
+                </div>
+                <button class="btn btn-danger w-100">اضافة الى السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 boy swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="guick-icons">
+                <a href="#guick-product" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href=""> <i class="fa-regular fa-heart"></i>
+                </a>
+
+
+                <a href=""> <i class="fa-solid fa-code-compare"></i>
+                </a>
+
+              </div>
+              <img src="images/bs1.jpeg" alt="">
+              <div class="product-info">
+                <h3>طقم رسمي</h3>
+                طقم رسمي انيق مناسب للحفلات الرسمية
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span> السعر300$ </span>
+                  <span>400$</span>
+                </div>
+                <button class="btn btn-danger w-100">اضافة الى السلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product mb-3 boy swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="guick-icons">
+                <a href="#guick-product" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href=""> <i class="fa-regular fa-heart"></i>
+                </a>
+
+
+                <a href=""> <i class="fa-solid fa-code-compare"></i>
+                </a>
+
+              </div>
+              <img src="images/bs1.jpeg" alt="">
+              <div class="product-info">
+                <h3>طقم رسمي</h3>
+                طقم رسمي انيق مناسب للحفلات الرسمية
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span> السعر300$ </span>
+                  <span>400$</span>
+                </div>
+                <button class="btn btn-danger w-100">اضافة الى السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 boy swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="guick-icons">
+                <a href="#guick-product" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href=""> <i class="fa-regular fa-heart"></i>
+                </a>
+
+
+                <a href=""> <i class="fa-solid fa-code-compare"></i>
+                </a>
+
+              </div>
+              <img src="images/bs1.jpeg" alt="">
+              <div class="product-info">
+                <h3>طقم رسمي</h3>
+                طقم رسمي انيق مناسب للحفلات الرسمية
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span> السعر300$ </span>
+                  <span>400$</span>
+                </div>
+                <button class="btn btn-danger w-100">اضافة الى السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 boy swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="guick-icons">
+                <a href="#guick-product" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href=""> <i class="fa-regular fa-heart"></i>
+                </a>
+
+
+                <a href=""> <i class="fa-solid fa-code-compare"></i>
+                </a>
+
+              </div>
+              <img src="images/bs1.jpeg" alt="">
+              <div class="product-info">
+                <h3>طقم رسمي</h3>
+                طقم رسمي انيق مناسب للحفلات الرسمية
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span> السعر300$ </span>
+                  <span>400$</span>
+                </div>
+                <button class="btn btn-danger w-100">اضافة الى السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 boy swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="guick-icons">
+                <a href="#guick-product" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href=""> <i class="fa-regular fa-heart"></i>
+                </a>
+
+
+                <a href=""> <i class="fa-solid fa-code-compare"></i>
+                </a>
+
+              </div>
+              <img src="images/bs1.jpeg" alt="">
+              <div class="product-info">
+                <h3>طقم رسمي</h3>
+                طقم رسمي انيق مناسب للحفلات الرسمية
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span> السعر300$ </span>
+                  <span>400$</span>
+                </div>
+                <button class="btn btn-danger w-100">اضافة الى السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-3 boy swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="guick-icons">
+                <a href="#guick-product" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href=""> <i class="fa-regular fa-heart"></i>
+                </a>
+
+
+                <a href=""> <i class="fa-solid fa-code-compare"></i>
+                </a>
+
+              </div>
+              <img src="images/bs1.jpeg" alt="">
+              <div class="product-info">
+                <h3>طقم رسمي</h3>
+                طقم رسمي انيق مناسب للحفلات الرسمية
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span> السعر300$ </span>
+                  <span>400$</span>
+                </div>
+                <button class="btn btn-danger w-100">اضافة الى السلة</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- If we need pagination -->
+        <!-- <div class="swiper-pagination"></div> -->
+
+        <!-- If we need navigation buttons -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+
+        <!-- If we need scrollbar -->
+        <!-- <div class="swiper-scrollbar"></div> -->
+
+      </div>
+
+
+
+
+
+    </div>
+
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer>
+        <div class="container">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+                <div class="col f1 mb-3">
+                    <img class="w-75" src="images/foter.jpg" alt="logo">
+                    <p class="text-white">
+                        كافة البضائع مكفولة فهي مصنوعة بشكل ممتاز وبدقة عالية تحت اشراف محترفين
+                    </p>
+                    <ul class="navbar-nav text-white">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i> سوريا-دمشق
+                        </li>
+                        <li>
+
+                            <i class="fa-solid fa-phone"></i>0969457162
+                        </li>
+
+                        <li>
+
+                            <i class="fa-solid fa-envelope"></i>kmhamad101@gmail.com
+                        </li>
+                    </ul>
+                </div>
+                <div class="col f2 mb-3">
+                    <h3>اهم الروابط</h3>
+                    <ul class="navbar-nav">
+                        <li><a href="">الرئيسية</a></li>
+                        <li><a href="">الرئيسية</a></li>
+                        <li><a href="">الرئيسية</a></li>
+                        <li><a href="">الرئيسية</a></li>
+                        <li><a href="">الرئيسية</a></li>
+
+                    </ul>
+                </div>
+                <div class="col f3 mb-3">
+                    <h3>التصنيفات </h3>
+                    <ul class="navbar-nav">
+                        <li><a href=""> جينز</a></li>
+                        <li><a href=""> جواكيت</a></li>
+                        <li><a href="">نسائي</a></li>
+                        <li><a href=""> محير</a></li>
+                        <li><a href=""> محير</a></li>
+
+                    </ul>
+                </div>
+
+
+                <div class="col f4 mb-3">
+                    <h3>النشرة البريدية </h3>
+                    <p>
+                        كافة البضائع مكفولة فهي مصنوعة بشكل ممتاز وبدقة عالية تحت اشراف محترفين
+
+                    </p>
+                    <form action="">
+                        <input type="text" placeholder="الرجاء ادخال البريد" class="form-control mb-3">
+                        <button class="btn btn-danger w-100">اشترك</button>
+                    </form>
+
+                </div>
+
+
+
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 mb-3">
+                <div class="col ">
+                    <img class="w-25 " src="images/fo2.jpg" alt="">
+                </div>
+                <div class="col d-flex justify-content-end">
+
+                    <p class="text-white text-center"> جميع الحقوق محفوظة &copy; متجر الكردي لتجارة الالبسة</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+    <!-- cart -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cart" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cart">سلة المشتريات</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class=" row row-cols-1 row-mini-card">
+                <div class="col mini-card d-flex justify-content-between align-items-center">
+                    <img class="img-fluid w-25" src="images/bs1.jpeg" alt="">
+                    <p>طقم رسمي لون اسود</p>
+                    <div class="btn-group btns-quantity-mini">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+
+                </div>
+                <div class="col mini-card d-flex justify-content-between align-items-center ">
+                    <img class="img-fluid w-25" src="images/bs1.jpeg" alt="">
+                    <p>طقم رسمي لون اسود</p>
+                    <div class="btn-group btns-quantity-mini ">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+
+                </div>
+                <div class="col mini-card d-flex justify-content-between align-items-center ">
+                    <img class="img-fluid w-25" src="images/bs1.jpeg" alt="">
+                    <p>طقم رسمي لون اسود</p>
+                    <div class="btn-group btns-quantity-mini ">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+
+                </div>
+                <div class="col mini-card d-flex justify-content-between align-items-center ">
+                    <img class="img-fluid w-25" src="images/bs1.jpeg" alt="">
+                    <p>طقم رسمي لون اسود</p>
+                    <div class="btn-group btns-quantity-mini ">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+
+                </div>
+            </div>
+            <div class="d-flex flex-column gap-3">
+                <p class="alert alert-danger p-3 text-center my-3">مجموع المنتجات 250$ فقط لا غير</p>
+                <button class="btn btn-primary w-100">عرض السلة</button>
+                <button class="btn btn-danger w-100">اتمام الطلب</button>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- login -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="login">تسجيل الدخول </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="mimi-login">
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">اسم المستخدم او البريد الالكتروني </label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+                    </div>
+                    <div class="mb-3">
+                        <label for="Password1" class="form-label">كلمة المرور</label>
+                        <input type="password" class="form-control" id="Password1">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1"> تذكر بياناتي</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+                </form>
+
+
+                <div class="alert alert-danger my-3 text-center">
+                    <a href="">انقر هنا في حال نسيت كلمة المرور</a>
+
+                </div>
+                <hr>
+
+                <div class="text-center mt-5">
+                    <i class="fa-regular fa-user fa-5x"></i>
+                    <p>لا يوجد لديك حساب؟؟</p>
+
+                    <a href="" class="btn btn-primary w-100">انشاء حساب جديد</a>
+                </div>
+
+
+
+
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
